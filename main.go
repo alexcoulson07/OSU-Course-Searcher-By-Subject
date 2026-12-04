@@ -51,7 +51,7 @@ func handleRequest() {
 	router.HandleFunc("/api/schoolSubjects", subjects)
 	router.HandleFunc("/api/subjectCourses", courses)
 	log.Fatal(http.ListenAndServe(":4003", handlers.CORS(
-		handlers.AllowedOrigins([]string{"http://localhost:4003"}),
+		handlers.AllowedOrigins([]string{"http://localhost:4321"}),
 		handlers.AllowedMethods([]string{"GET"}),
 	)(router)))
 }
